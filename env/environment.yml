@@ -1,0 +1,21 @@
+name: ccj-env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - numpy
+  - pandas
+  - pyarrow
+  - openpyxl
+  - matplotlib
+  - scikit-learn
+  - xgboost
+  - lightgbm
+  - shap
+  - libpysal
+  - esda
+  - jupyter
+  - ipykernel
+  - pip
+  - pip:
+    - dice-ml

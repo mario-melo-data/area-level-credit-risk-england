@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Predictive Modelling of Area-Level Credit Risk in England"
+type: software
+authors:
+  - family-names: "Melo Ceron"
+    given-names: "Mario Andres"
+date-released: "2026-11-29"
+license: MIT
+repository-code: "https://github.com/mario-melo-data/area-level-credit-risk-england"
+abstract: "Code for an MSc Data Science dissertation (City St George's, University of London) predicting one-year-ahead top-decile consumer County Court Judgment rates across England's 33,755 LSOA21 areas, with walk-forward validation, calibration, explainability, a disparity audit and spatial diagnostics. The Registry Trust data are not included."
+keywords:
+  - credit risk
+  - machine learning
+  - County Court Judgments
+  - walk-forward validation
+  - probability calibration
+  - explainable machine learning

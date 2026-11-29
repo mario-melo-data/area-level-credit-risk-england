@@ -1,0 +1,38 @@
+# Data: nothing under data/ is committed except data/README.md
+data/*
+!data/README.md
+
+# Private working folders from the original project
+logs/
+minutes/
+Drafts/
+drafts/
+evidence/
+outputs/appendix/
+
+# Data and office files anywhere in the repository
+*.csv
+*.xlsx
+*.xls
+*.parquet
+*.pkl
+*.json
+*.docx
+
+# Credentials and local environment files
+.env
+.env.*
+*.key
+*.pem
+.venv/
+venv/
+
+# Machine and editor files
+anaconda_projects/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
